@@ -119,9 +119,9 @@ The frequency band is allocated now. Now we need to get the Gateway ID. To get t
 
 
 ## OUTPUT 
+<img width="753" height="464" alt="image" src="https://github.com/user-attachments/assets/f5841f86-b9e3-448d-ba11-510d89394af8" />
 
-
-
+<img width="753" height="464" alt="image" src="https://github.com/user-attachments/assets/1d21d57c-407e-403c-aa19-cc6532e480f8" />
 
 ## Result: 
 The Dragino LPS8 Indoor LoRaWAN Gateway was successfully configured and connected.
